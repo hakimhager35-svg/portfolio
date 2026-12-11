@@ -57,3 +57,7 @@ body { background: #f3ede3; }
   .hp-facts { grid-template-columns: repeat(4, auto); }
 }
 @media (min-width: 1100px) { .hp-grid-ms { grid-template-columns: 1fr 1fr 1fr; } .hp-hero { padding-left: max(48px, calc((100% - 1180px) / 2 + 48px)); padding-right: 48px; } }
+
+.hp-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.hp-project .hp-btn-ghost { background: transparent; border: 1px solid var(--line); color: var(--ink); }
+.hp-project .hp-frame { width: 100%; }
